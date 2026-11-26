@@ -1,12 +1,15 @@
-
 //CODIGO MODAL
 let btnAjuda = document.querySelector (".botao-ajuda");
 let btnAjuda = document.querySelector (".botao-fechar");
 let btnAjuda = document.querySelector (".modal-fundo");
+
+
 btnAjuda.addEventListener ("click", abreModal);
 btnFechar.addEventListener ("click", fechaModal);
+
+
 function abreModal () {
-abreModal.style.display = "block";
+Modal.style.display = "block";
 
 }
 
@@ -19,8 +22,12 @@ Modal.style.disṕlay = "none";
 let tamanhoFonteAtual=16;
 const valorAdicionado=2;
 const valorSubtraido=2;
+
 let btnAumentaFonte= document.getElementByld("btnAumenta Texto");
 let btnDiminuiFonte= document.getElementByld("btnDiminui Texto");
+
+btnAumentaFonte.addEventListener("click", aumentaFonte);
+btnDiminuiFonte.addEventListener("click", DiminuiFonte);
 
 function aumentaFonte(){
 tamanhoFonteAtual = tamanhoFonteAtual + valorAdicionado;
@@ -39,6 +46,7 @@ document.documentElement.style.fontSize = `${tamanhoFonteAtual}px`;
 let lendo=false;
 
 let btnLeitura = document.querySelector(".botao-leitura");
+
 btnLeitura.addEventListener("click", lerEmVozAlta);
 
 function lerEmVozAlta(){
